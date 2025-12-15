@@ -1,0 +1,30 @@
+[
+  {
+    "url": "https://jsonplaceholder.typicode.com/",
+    "method": "GET",
+    "headers": {},
+    "body": ""
+  },
+  {
+    "url": "http://localhost:8080",
+    "method": "GET",
+    "headers": {},
+    "body": ""
+  },
+  {
+    "url": "http://localhost:8080",
+    "method": "GET",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": "{\n  \"title\": \"foo\",\n  \"body\": \"bar\",\n  \"userId\": 1\n}"
+  },
+  {
+    "url": "https://jsonplaceholder.typicode.com/posts/1",
+    "method": "GET",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": "{\n  \"title\": \"foo\",\n  \"body\": \"bar\",\n  \"userId\": 1\n}"
+  }
+]
